@@ -1,0 +1,47 @@
+*{box-sizing: border-box;margin: 0;padding: 0;}
+
+body{font-family: arial;background: whitesmoke;}
+main{display: flex;flex-direction: column;justify-content: center;align-items: center;}
+header{height: 4rem;display: flex;justify-content: space-between;align-items: center;background: rgb(17, 152, 214);padding: 0.4rem 1.5rem;box-shadow: 0rem 0rem 0.15rem black;position: fixed;width: 100%;}
+header{img{height: 80%;}}
+
+
+
+.nav-bar{display: flex;gap: 1rem;a{text-decoration: none;color: black;font-weight: bold;font-size: 1.3rem;}}
+
+
+
+.headLinks{gap: 2rem;display: flex;a{text-decoration: none;color: black;font-weight: bold;font-size: 1.2rem;}}
+
+.intro{display: flex;flex-direction: column;align-items: center;
+.introTittle{margin: 6rem 1.5rem 1rem;}
+input{padding: 0.2rem 0.2rem;font-size: 1rem;background: white;border:solid 0.1rem black;width: 20rem;}
+.submit{background: lightskyblue;border: none;padding: 0.4rem 1rem;font-weight: bold;font-size: 1.25rem;margin: 1.5rem;}
+}
+
+.process{margin: 3rem;}
+
+.step{display: flex;flex-direction: row;align-items: center;margin: 1.5rem;}
+
+.stepIcon img{border-radius: 50%;height: 3rem;margin-right: 3rem;}
+
+.video{display: flex;justify-content: center;margin: 0rem  0rem 4rem;}
+
+footer{background:lightskyblue;padding: 0.5rem;text-align: center;font-weight: bold;font-size: 1.2rem;box-shadow: 0rem 0rem 0.15rem black;}
+
+
+button:hover{cursor: pointer;transform: scale(1.06);transition: all ease 0.2s;}
+
+.pricing{display: flex;margin-bottom: 3rem;justify-content: center;gap: 1.5rem;flex-wrap: wrap;}
+
+.plan{border: solid 0.1rem black;width: 15rem;}
+
+.priceTittle{text-align: center;background: lightgray;height: 100;padding: 0.5rem;font-weight: bold;}
+.price{margin-bottom: 0.3rem;margin-top: 0.7rem;}
+.priceInfo{display: flex;flex-direction:column;align-items: center;line-height: 2rem;}
+
+.select{padding: 0.3rem 1.5rem;background: lightskyblue;border: none;font-size: 1.1rem;font-weight: bold;margin: 1rem;}
+
+@media screen and (max-width:500px) {
+    .nav-bar{display: none;}
+}
